@@ -1,0 +1,8 @@
+node_modules
+.git
+.openai
+agent/workspace
+**/__pycache__
+tests
+*.zip
+*.tar.gz
